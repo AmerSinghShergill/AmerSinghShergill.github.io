@@ -156,7 +156,7 @@
         <button id="B9">Others</button>
         <p id="B10">Hardware</p>
         <button id="B11">Volumetric Dis.</button>
-        <button id="B12">Drone Project</button>
+        <button id="B12">Drone</button>
         <button id="B13">Others</button>
         <button id="B14">Model Rockets</button>
         <button id="B15">Contact</button>
