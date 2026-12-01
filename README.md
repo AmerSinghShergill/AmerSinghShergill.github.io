@@ -148,8 +148,8 @@
         <button id="B1">About</button>
         <button id="B2">News</button>
         <p id="B3">Software</p>
-        <button id="B4">Physics Engine</button>
-        <button id="B5">Android apps</button>
+        <button id="B4">Physics Eng.</button>
+        <button id="B5">Android</button>
         <button id="B6">HTML</button>
         <button id="B7">AI</button>
         <button id="B8">C++ SFML</button>
