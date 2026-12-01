@@ -171,7 +171,7 @@
             let content = document.getElementById("content");
             let B1 = document.getElementById("B1");
             B1.addEventListener("click", () => {
-                content.innerHTML = "<h2>About</h2><p>This website contains a lot of my personal projects and stuff I wanted to show, a lot of it is unfinished,<br> as this website is very new, created on the 18/11/2026 and launched on the 1/12/2026. <br>I may polish up some of my old projects and put them here. <br>You can see what I have decided to add in the news section. <br>I have some good ideas of old projects that I can add here soon. <br>The source code of all is available. If you have any questions, or want to suggest a feature, you can email me. <br>This Website is currently hosted on a ESP32-S3-N16R8.</p>";
+                content.innerHTML = "<h2>About</h2><p>This website contains a lot of my personal projects and stuff I wanted to show, a lot of it is unfinished,<br> as this website is very new, created on the 18/11/2026 and launched on the 1/12/2026. <br>I may polish up some of my old projects and put them here. <br>You can see what I have decided to add in the news section. <br>I have some good ideas of old projects that I can add here soon. <br>The source code of all is available. If you have any questions, or want to suggest a feature, you can email me. <br>This Website is currently hosted on Github pages, the original plan however was to host it on a ESp32-S3-N16R8.</p>";
             });
             let B2 = document.getElementById("B2");
             B2.addEventListener("click", () => {
