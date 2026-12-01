@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Amer Singh Shergill</title>
+        <!--<title>Amer Singh Shergill</title>-->
         <style>
             body {
                 font-family: Arial, sans-serif;
@@ -171,7 +171,7 @@
             let content = document.getElementById("content");
             let B1 = document.getElementById("B1");
             B1.addEventListener("click", () => {
-                content.innerHTML = "<h2>About</h2><p>This website contains a lot of my personal projects and stuff I wanted to show, a lot of it is unfinished,<br> as this website is very new, created on the 18/11/2026 and launched on the 1/12/2026. <br>I may polish up some of my old projects and put them here. <br>You can see what I have decided to add in the news section. <br>I have some good ideas of old projects that I can add here soon. <br>The source code of all is available. If you have any questions, or want to suggest a feature, you can email me. <br>This Website is currently hosted on Github pages, the original plan however was to host it on a ESp32-S3-N16R8.</p>";
+                content.innerHTML = "<h2>About</h2><p>This website contains a lot of my personal projects and stuff I wanted to show, a lot of it is unfinished,<br> as this website is very new, created on the 18/11/2026 and launched on the 1/12/2026. <br>I may polish up some of my old projects and put them here. <br>You can see what I have decided to add in the news section. <br>I have some good ideas of old projects that I can add here soon. <br>The source code of all is available. If you have any questions, or want to suggest a feature, you can email me. <br>This Website is currently hosted on Github pages, the original plan however was to host it on a ESP32-S3-N16R8.</p>";
             });
             let B2 = document.getElementById("B2");
             B2.addEventListener("click", () => {
@@ -223,7 +223,7 @@
             });
             let B16 = document.getElementById("B16");
             B16.addEventListener("click", () => {  
-                content.innerHTML = "<h2>Space</h2> <p>Look at this image, can you see that tiny dot? <BR>Yeah right their, that dot.<br> That dot, is the earth.</p> <img style='width: 30%; height: 40%;' src='https://science.nasa.gov/wp-content/uploads/2024/04/pale-blue-dot-revised.jpg?resize=2000,1979' alt='If this image doesn't show, that would be so annoying.'>Pale Blue Dot<img> <br> <p>\"The cosmos is within us. We are made of star-stuff. We are a way for the universe to know itself\"<br>-Carl Sagan from <i>Cosmos</i></p><br><br> <p>That image was taken by Voyager 1, from 6 billion km away, launched in 1977. The image is called <i>The Pale Blue Dot</i>.<br>It is currently the farthest man made object from earth, and is currentrly out side the solarsytem, <br>it takes just over 24 hours to send a signal to it, and another 24 hours to get a signal back. <br>It is currently  25.93 billion kilometers away from earth, and is travelling at ~16.9 km/s, or ~60,905 km/h. <br>When the Pale Blue Dot Photo was taken however, it was only 6 billion km away, in February 14, 1990. <br>Just 34 minutes after taking the pale blue dot photo,<br> Voyager 1s cameras were permanently shutdown to conserve power.</p>";
+                content.innerHTML = "<h2>Space</h2> <p>Look at this image, can you see that tiny dot? <BR>Yeah right their, that dot.<br> That dot, is the earth.</p> <img style='width: 30%; height: 40%;' src='https://science.nasa.gov/wp-content/uploads/2024/04/pale-blue-dot-revised.jpg?resize=2000,1979' alt='If this image doesn't show, that would be so annoying.'>Pale Blue Dot<img> <br> <p>\"The cosmos is within us. We are made of star-stuff. We are a way for the universe to know itself\"<br>-Carl Sagan from <i>Cosmos</i></p><br><br> <p>That image was taken by Voyager 1, from 6 billion km away, launched in 1977. The image is called <i>The Pale Blue Dot</i>.<br>It is currently the farthest man made object from earth, and is currentrly out side the solarsytem, <br>it takes just over 24 hours to send a signal to it, and another 24 hours to get a signal back. <br>It is currently  25.93 billion kilometers away from earth, and is travelling at ~16.9 km/s, or ~60,905 km/h. <br>When the Pale Blue Dot Photo was taken however, it was only 6 billion km away, in February 14, 1990. <br>Just 34 minutes after taking the pale blue dot photo, Voyager 1s <br>cameras were permanently shutdown to conserve power.</p>";
             });
         </script>
     </body>
