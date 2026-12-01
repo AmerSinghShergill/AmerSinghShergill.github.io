@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!--<!DOCTYPE html>-->
 <html lang="en">
     <head>
         <meta charset="UTF-8">
@@ -35,7 +35,7 @@
                 color: #333;
                 font-size: 4rem;
                 position: absolute;
-                top: -3%;
+                top: 0%;
                 left: 50%;
                 transform: translateX(-50%);
             }
