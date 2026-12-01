@@ -40,7 +40,7 @@
                 transform: translateX(-50%);
             }
             button {
-                padding: 10px 20px;
+                /*padding: 10px 20px;*/
                 font-size: 1.25rem;
                 border: none;
                 border-radius: 5px;
@@ -48,6 +48,7 @@
                 color: white;
                 cursor: pointer;
                 width: 7.81%;
+                margin: 2px;
             }
             #B1 {
                 position: absolute;
